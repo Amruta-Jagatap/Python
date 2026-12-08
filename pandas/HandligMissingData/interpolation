@@ -1,0 +1,9 @@
+linear
+polinominal
+
+use 
+1 - preserve data integrity
+2 - smooth trends
+3 - Avoid data loss
+
+interpolate() is the method gives the estimate of value on the basis of other data points- fill missing value
