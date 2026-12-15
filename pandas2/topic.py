@@ -11,3 +11,5 @@ data = {
 }
 df = pd.DataFrame(data)
 print(df)
+print(f'shape:{df.shape}')
+print(f'columns: {df.columns}')

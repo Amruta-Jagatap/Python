@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        {% include 'navbar.html' %}
+        <h1>
+           Welcome to home page
+        </h1>
+        <form action="/index/" method="POST">
+            {% csrf_token %}
+        <input type ="text" name="name">
+        <input type ="radio" name="radio">
+        <input type ="Checkbox" name="check">
+        <button>Send</button>
+        </form>   
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. A alias fuga rerum officiis distinctio quia voluptates. Sit expedita sed eveniet nemo saepe. Vero ab consequuntur obcaecati repellendus, reprehenderit repellat eos.
+        </p>
+        {%if isActive %}
+       <div>        
+        <h5>Todays date is {{date}}</h5>
+        <h5>Todays date is {{name}}</h5>
+        <hr>
+        <h1>Student data</h1>
+        <h2>Student name : {{student_data.student_name}}</h2>
+        <h2>Student college : {{student_data.student_college}}</h2>
+        <h2>Student city : {{student_data.student_city}}</h2>
+       </div>
+       <hr>
+       <h1>Your Favorate Programs</h1>
+       {%for p in list_of_programs %}
+       <h3>{{p}}</h3>
+       {% endfor %}
+       {% endif %}
+    </div>
+</body>
+</html>
